@@ -1,0 +1,46 @@
+# Виртуальные окружения
+venv/
+env/
+.venv/
+
+# Python артефакты
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Файлы дистрибутивов
+dist/
+build/
+*.egg-info/
+
+# Локальные настройки
+.env
+.DS_Store
+Thumbs.db
+
+# Артефакты pytest
+.pytest_cache/
+.cache/
+pytestdebug.log
+
+# Журналы pytest
+pytest.log
+test*.log
+
+# Временные файлы pytest
+.coverage
+coverage.xml
+.coverage.*
+
+# Pytest HTML отчёты
+htmlcov/
+
+# Pytest JUnit XML отчёты
+junit-results.xml
+test-results.xml
+
+# Другие возможные файлы pytest
+.hypothesis/
